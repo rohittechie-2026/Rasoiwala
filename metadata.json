@@ -1,0 +1,6 @@
+{
+  "name": "Rasoiwala",
+  "description": "Authentic Indian online food delivery with residency ordering, UPI/Card/COD checkout, SMS delivery PIN verification, live tracking, and digital restaurant bills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
